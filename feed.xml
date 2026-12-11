@@ -5,9 +5,12 @@
     <link>https://github.com/nazarvostok/world-news-rss</link>
     <description>Мировые события, важные новости стран G20 и локальные ИИ-модели.</description>
     <language>ru</language>
+    <lastBuildDate>Fri, 11 Dec 2026 08:22:55 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/nazarvostok/world-news-rss/refs/heads/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Лента готова к подписке</title>
+      <link>https://github.com/nazarvostok/world-news-rss</link>
+      <pubDate>Fri, 11 Dec 2026 08:22:55 GMT</pubDate>
       <guid isPermaLink="false">world-news-rss:welcome</guid>
       <description>Это проверочная запись, не новостной выпуск. Здесь будут появляться краткие сводки со ссылками на источники.</description>
     </item>
