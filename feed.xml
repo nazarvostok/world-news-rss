@@ -5,9 +5,16 @@
     <link>https://github.com/nazarvostok/world-news-rss</link>
     <description>Мировые события, важные новости стран G20 и локальные ИИ-модели.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:26:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:52:19 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/nazarvostok/world-news-rss/refs/heads/main/feed.xml" rel="self" type="application/rss+xml" />
-        <item>
+    <item>
+      <title>Тест №2: проверка обновления Feeder</title>
+      <link>https://github.com/nazarvostok/world-news-rss/blob/main/feed.xml</link>
+      <guid isPermaLink="false">world-news-rss:2026-12-11:test-2</guid>
+      <pubDate>Fri, 11 Dec 2026 08:52:19 GMT</pubDate>
+      <description>Это новая проверочная запись, не новость. Если она видна в Feeder, приложение получило обновление ленты.</description>
+    </item>
+    <item>
       <title>Пробная сводка • 11 декабря 2026</title>
       <link>https://github.com/nazarvostok/world-news-rss</link>
       <guid isPermaLink="false">world-news-rss:2026-12-11:test</guid>
