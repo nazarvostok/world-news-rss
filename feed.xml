@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Главные новости мира</title>
+    <link>https://github.com/nazarvostok/world-news-rss</link>
+    <description>Мировые события, важные новости стран G20 и локальные ИИ-модели.</description>
+    <language>ru</language>
+    <atom:link href="https://raw.githubusercontent.com/nazarvostok/world-news-rss/main/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Лента готова к подписке</title>
+      <guid isPermaLink="false">world-news-rss:welcome</guid>
+      <description>Это проверочная запись, не новостной выпуск. Здесь будут появляться краткие сводки со ссылками на источники.</description>
+    </item>
+  </channel>
+</rss>
