@@ -5,14 +5,14 @@
     <link>https://github.com/nazarvostok/world-news-rss</link>
     <description>Мировые события, важные новости стран G20 и локальные ИИ-модели.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:22:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:26:03 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/nazarvostok/world-news-rss/refs/heads/main/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Лента готова к подписке</title>
+        <item>
+      <title>Пробная сводка • 11 декабря 2026</title>
       <link>https://github.com/nazarvostok/world-news-rss</link>
-      <pubDate>Fri, 11 Dec 2026 08:22:55 GMT</pubDate>
-      <guid isPermaLink="false">world-news-rss:welcome</guid>
-      <description>Это проверочная запись, не новостной выпуск. Здесь будут появляться краткие сводки со ссылками на источники.</description>
+      <guid isPermaLink="false">world-news-rss:2026-12-11:test</guid>
+      <pubDate>Fri, 11 Dec 2026 08:26:03 GMT</pubDate>
+      <description>&lt;p&gt;Пробный выпуск для проверки Feeder, вне расписания.&lt;/p&gt;&lt;h3&gt;Мир: ФРС США повысила ставку&lt;/h3&gt;&lt;p&gt;9 декабря ФРС подняла целевой диапазон ставки на 0,25 процентного пункта, до 4,00–4,25%. Это важный ориентир для стоимости долларового финансирования. &lt;a href=&quot;https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm&quot;&gt;ФРС США&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Внутри стран G20: Канада: чистые зарубежные активы снизились&lt;/h3&gt;&lt;p&gt;По данным от 10 декабря, разница между зарубежными активами и обязательствами Канады сократилась за третий квартал на 41,5 млрд канадских долларов. Основной вклад внесла переоценка активов по рыночным ценам. &lt;a href=&quot;https://www150.statcan.gc.ca/n1/daily-quotidien/261210/dq261210a-eng.pdf#page=1&quot;&gt;Статистическое управление Канады&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Локальные ИИ-модели: Open WebUI добавил автоматизации&lt;/h3&gt;&lt;p&gt;В релизе 0.14.0 появились запланированные проверки, которые могут обращаться к модели только при обнаружении изменений. Это обновление инструмента для локальных моделей, а не новая модель. &lt;a href=&quot;https://github.com/open-webui/open-webui/releases/tag/v0.14.0&quot;&gt;Заметки к релизу Open WebUI&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
