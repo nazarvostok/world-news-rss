@@ -5,7 +5,7 @@
     <link>https://github.com/nazarvostok/world-news-rss</link>
     <description>Мировые события, важные новости стран G20 и локальные ИИ-модели.</description>
     <language>ru</language>
-    <atom:link href="https://raw.githubusercontent.com/nazarvostok/world-news-rss/main/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://raw.githubusercontent.com/nazarvostok/world-news-rss/refs/heads/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Лента готова к подписке</title>
       <guid isPermaLink="false">world-news-rss:welcome</guid>
